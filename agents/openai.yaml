@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smart Skill Router"
+  short_description: "Route tasks to the best installed skills automatically"
+  default_prompt: "Use $smart-skill-router to select suitable installed skills for my task, combine them when useful, and fall back to general capability when none fit."
