@@ -34,7 +34,13 @@ git clone https://github.com/chenyueve-alt/smart-skill-router.git ~/.codex/skill
 
 Restart or reload Codex if your current session does not discover the new skill automatically.
 
-## Quick usage
+## Verifying your installation
+
+1. Restart Codex and confirm the skill appears in the available skills list.
+2. Send a task that should trigger routing and confirm the matching skill is selected automatically.
+3. If it does not trigger, check the skill directory path and name against the installation steps above.
+
+   ## Quick usage
 
 Just describe the result you want—no skill name required:
 
